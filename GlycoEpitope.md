@@ -1,4 +1,4 @@
-## Query-1: List of epitope id and name
+## SPARQL Query -1: List of epitope id and name
 
 ```
 DEFINE sql:select-option "order"
@@ -23,4 +23,5 @@ WHERE{
 }
 ```
 
+## GlycoEpitope RDF Schema
 ![GlycoEpitope RDF Schema](https://github.com/glycoinfo/rdf/blob/master/schema/glycoepitope_schema.png)
