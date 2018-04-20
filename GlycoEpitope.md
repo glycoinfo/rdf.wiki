@@ -23,4 +23,4 @@ WHERE{
 }
 ```
 
-[GlycoEpitope RDF Schema](https://github.com/glycoinfo/rdf/blob/master/schema/glycoepitope_schema.png?raw=true)
+![GlycoEpitope RDF Schema](https://github.com/glycoinfo/rdf/blob/master/schema/glycoepitope_schema.png)
