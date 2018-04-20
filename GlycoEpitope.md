@@ -22,3 +22,5 @@ WHERE{
         ?epitope rdfs:label ?epitope_name .
 }
 ```
+
+[GlycoEpitope RDF Schema](https://integbio.jp/rdf/schema/glycoepitope/2015-11-18/glycoepitope_schema.png)
