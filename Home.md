@@ -1,3 +1,4 @@
-Welcome to the rdf wiki!
+Welcome to the GLIC-rdf wiki!
 
-# Sample of SPARQL Query
+# SPARQL Query and RDF Schema
+* 
